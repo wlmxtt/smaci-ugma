@@ -1,0 +1,632 @@
+{
+  "version": "1.0.0",
+  "descripcion": "Inventario esperado por Zonas y Puntos de Control con Catálogo de Criterios Normativos COVENIN/NFPA para SMA-CI",
+  "zonas": [
+    {
+      "id": "Z1",
+      "nombre": "Piso de aulas de Ingeniería P1",
+      "descripcion": "Área académica principal del primer piso del edificio de Ingeniería",
+      "puntos_control": [
+        {
+          "id": "PC-01",
+          "nombre": "Pasillo Principal Oeste - Aulas 101-104",
+          "ubicacion_especifica": "Frente al aula 102 en pasillo principal",
+          "items_esperados": [
+            {
+              "tipo": "EXT",
+              "codigo_item": "EXT-PC01",
+              "nombre": "Extintor de Polvo Químico Seco ABC 10 lbs",
+              "especificacion": "PQS 10 lbs con manómetro de presión y precinto de seguridad",
+              "cantidad": 1
+            },
+            {
+              "tipo": "SEÑ",
+              "codigo_item": "SEÑ-PC01",
+              "nombre": "Señaletica de Extintor y Ruta de Evacuación",
+              "especificacion": "Cartel fotoluminiscente 20x30 cm a 1.80m de altura",
+              "cantidad": 2
+            },
+            {
+              "tipo": "PUL",
+              "codigo_item": "PUL-PC01",
+              "nombre": "Pulsador Manual de Alarma de Incendio",
+              "especificacion": "Estación manual de jalón color rojo con cristal protector",
+              "cantidad": 1
+            },
+            {
+              "tipo": "LUZ",
+              "codigo_item": "LUZ-PC01",
+              "nombre": "Lámpara de Emergencia LED",
+              "especificacion": "Luz de emergencia autónoma LED con batería de respaldo 90 min",
+              "cantidad": 1
+            }
+          ]
+        },
+        {
+          "id": "PC-02",
+          "nombre": "Pasillo Central - Entrada Escaleras",
+          "ubicacion_especifica": "Junto al acceso a las escaleras de emergencia",
+          "items_esperados": [
+            {
+              "tipo": "EXT",
+              "codigo_item": "EXT-PC02",
+              "nombre": "Extintor de Dióxido de Carbono CO2 5 lbs",
+              "especificacion": "CO2 5 lbs para riesgos eléctricos con corneta de descarga",
+              "cantidad": 1
+            },
+            {
+              "tipo": "SEÑ",
+              "codigo_item": "SEÑ-PC02",
+              "nombre": "Señal de Dirección de Evacuación Escaleras",
+              "especificacion": "Señal con flecha indicadora de bajada fotoluminiscente",
+              "cantidad": 1
+            },
+            {
+              "tipo": "LET",
+              "codigo_item": "LET-PC02",
+              "nombre": "Letrero Salida de Emergencia",
+              "especificacion": "Letrero verde fotoluminiscente SALIDA DE EMERGENCIA",
+              "cantidad": 1
+            },
+            {
+              "tipo": "PTA",
+              "codigo_item": "PTA-PC02",
+              "nombre": "Puerta Cortafuego Acceso a Escaleras",
+              "especificacion": "Puerta RF-60 con barra antipánico y cierrapuertas hidráulico",
+              "cantidad": 1
+            }
+          ]
+        },
+        {
+          "id": "PC-03",
+          "nombre": "Pasillo Este - Aulas 105-108",
+          "ubicacion_especifica": "Final del pasillo este frente a laboratorios",
+          "items_esperados": [
+            {
+              "tipo": "EXT",
+              "codigo_item": "EXT-PC03",
+              "nombre": "Extintor de Polvo Químico Seco ABC 10 lbs",
+              "especificacion": "PQS 10 lbs soporte de pared de alta resistencia",
+              "cantidad": 1
+            },
+            {
+              "tipo": "BIE",
+              "codigo_item": "BIE-PC03",
+              "nombre": "Boca de Incendio Equipada (BIE 1.5\")",
+              "especificacion": "Gabinete metálico rojo con manguera 30m 1.5\", pitón regulable y válvula",
+              "cantidad": 1
+            },
+            {
+              "tipo": "SEÑ",
+              "codigo_item": "SEÑ-PC03",
+              "nombre": "Señal BIE y Extintor",
+              "especificacion": "Señales fotoluminiscentes identificadoras de gabinete BIE y extintor",
+              "cantidad": 2
+            },
+            {
+              "tipo": "LUZ",
+              "codigo_item": "LUZ-PC03",
+              "nombre": "Lámpara de Emergencia LED",
+              "especificacion": "Luz de emergencia LED doble faro",
+              "cantidad": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Z2",
+      "nombre": "Laboratorio de Computación 1",
+      "descripcion": "Laboratorio de informática y desarrollo con equipos de cómputo",
+      "puntos_control": [
+        {
+          "id": "PC-04",
+          "nombre": "Laboratorio de Cómputo 1 - Área Servidores y Acceso",
+          "ubicacion_especifica": "Entrada principal del laboratorio junto al rack de red",
+          "items_esperados": [
+            {
+              "tipo": "EXT",
+              "codigo_item": "EXT-PC04",
+              "nombre": "Extintor CO2 10 lbs (Equipos Electrónicos)",
+              "especificacion": "Agente limpio CO2 10 lbs sin residuo para equipos electrónicos",
+              "cantidad": 1
+            },
+            {
+              "tipo": "SEÑ",
+              "codigo_item": "SEÑ-PC04",
+              "nombre": "Señal Extintor CO2 y Riesgo Eléctrico",
+              "especificacion": "Señal fotoluminiscente Extintor CO2 y advertencia eléctrica",
+              "cantidad": 2
+            },
+            {
+              "tipo": "PUL",
+              "codigo_item": "PUL-PC04",
+              "nombre": "Pulsador Manual de Alarma",
+              "especificacion": "Pulsador de pared direccionable",
+              "cantidad": 1
+            },
+            {
+              "tipo": "LUZ",
+              "codigo_item": "LUZ-PC04",
+              "nombre": "Lámpara de Emergencia LED",
+              "especificacion": "Luz de emergencia sobre puerta de acceso",
+              "cantidad": 1
+            },
+            {
+              "tipo": "LET",
+              "codigo_item": "LET-PC04",
+              "nombre": "Letrero Indicador de Salida",
+              "especificacion": "Cartel iluminado SALIDA",
+              "cantidad": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Z3",
+      "nombre": "Laboratorio de Computación 2",
+      "descripcion": "Laboratorio de redes, robótica y telecomunicaciones",
+      "puntos_control": [
+        {
+          "id": "PC-05",
+          "nombre": "Laboratorio de Cómputo 2 - Zona Central",
+          "ubicacion_especifica": "Pared lateral izquierda junto a puerta secundaria",
+          "items_esperados": [
+            {
+              "tipo": "EXT",
+              "codigo_item": "EXT-PC05",
+              "nombre": "Extintor de Gas Halotrón / CO2 10 lbs",
+              "especificacion": "Extintor para protección de datos y circuitos electrónicos",
+              "cantidad": 1
+            },
+            {
+              "tipo": "SEÑ",
+              "codigo_item": "SEÑ-PC05",
+              "nombre": "Señal de Extintor y Evacuación",
+              "especificacion": "Señal fotoluminiscente regulada COVENIN 1052",
+              "cantidad": 2
+            },
+            {
+              "tipo": "LUZ",
+              "codigo_item": "LUZ-PC05",
+              "nombre": "Lámpara de Emergencia LED",
+              "especificacion": "Luz de emergencia autónoma con batería",
+              "cantidad": 1
+            },
+            {
+              "tipo": "PTA",
+              "codigo_item": "PTA-PC05",
+              "nombre": "Puerta de Salida del Laboratorio",
+              "especificacion": "Puerta con cerradura antipánico integrada",
+              "cantidad": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Z4",
+      "nombre": "Coordinación de Pasantías",
+      "descripcion": "Oficina administrativa de gestión académica y empresarial",
+      "puntos_control": [
+        {
+          "id": "PC-06",
+          "nombre": "Oficina Coordinación de Pasantías",
+          "ubicacion_especifica": "Área de recepción cerca del archivo central",
+          "items_esperados": [
+            {
+              "tipo": "EXT",
+              "codigo_item": "EXT-PC06",
+              "nombre": "Extintor Polvo Químico Seco ABC 10 lbs",
+              "especificacion": "PQS 10 lbs con soporte a la pared a 1.20m",
+              "cantidad": 1
+            },
+            {
+              "tipo": "SEÑ",
+              "codigo_item": "SEÑ-PC06",
+              "nombre": "Señal Extintor y Ruta de Evacuación",
+              "especificacion": "Señal de extintor y flecha de salida",
+              "cantidad": 2
+            },
+            {
+              "tipo": "PUL",
+              "codigo_item": "PUL-PC06",
+              "nombre": "Pulsador de Alarma de Incendio",
+              "especificacion": "Pulsador manual tipo cajetín rojo",
+              "cantidad": 1
+            },
+            {
+              "tipo": "LUZ",
+              "codigo_item": "LUZ-PC06",
+              "nombre": "Lámpara de Emergencia LED",
+              "especificacion": "Luz LED de emergencia autónoma",
+              "cantidad": 1
+            },
+            {
+              "tipo": "LET",
+              "codigo_item": "LET-PC06",
+              "nombre": "Letrero de Salida",
+              "especificacion": "Letrero de salida fotoluminiscente",
+              "cantidad": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Z5",
+      "nombre": "Comedor",
+      "descripcion": "Área de comedor universitario y cocina de servicio",
+      "puntos_control": [
+        {
+          "id": "PC-07",
+          "nombre": "Comedor - Zona de Cocina y Preparación",
+          "ubicacion_especifica": "Pared adyacente a la zona de cocción",
+          "items_esperados": [
+            {
+              "tipo": "EXT",
+              "codigo_item": "EXT-PC07",
+              "nombre": "Extintor Clase K para Grasas y Aceites",
+              "especificacion": "Extintor base acetato de potasio 6 litros Clase K",
+              "cantidad": 1
+            },
+            {
+              "tipo": "SEÑ",
+              "codigo_item": "SEÑ-PC07",
+              "nombre": "Señal Extintor Clase K y BIE",
+              "especificacion": "Señales fotoluminiscentes específicas de cocina",
+              "cantidad": 2
+            },
+            {
+              "tipo": "BIE",
+              "codigo_item": "BIE-PC07",
+              "nombre": "Boca de Incendio Equipada (BIE 1.5\")",
+              "especificacion": "Gabinete BIE con manguera semi-rígida de 30m",
+              "cantidad": 1
+            },
+            {
+              "tipo": "PUL",
+              "codigo_item": "PUL-PC07",
+              "nombre": "Pulsador Manual de Alarma de Incendio",
+              "especificacion": "Estación manual resistente a altas temperaturas",
+              "cantidad": 1
+            }
+          ]
+        },
+        {
+          "id": "PC-08",
+          "nombre": "Comedor - Sala Principal de Mesas",
+          "ubicacion_especifica": "Junto a la salida principal hacia las áreas verdes",
+          "items_esperados": [
+            {
+              "tipo": "EXT",
+              "codigo_item": "EXT-PC08",
+              "nombre": "Extintor PQS ABC 15 lbs",
+              "especificacion": "PQS 15 lbs gran capacidad para área abierta",
+              "cantidad": 1
+            },
+            {
+              "tipo": "SEÑ",
+              "codigo_item": "SEÑ-PC08",
+              "nombre": "Señalización de Salida de Emergencia y Extintor",
+              "especificacion": "Señal grande fotoluminiscente de ruta de escape",
+              "cantidad": 2
+            },
+            {
+              "tipo": "LUZ",
+              "codigo_item": "LUZ-PC08",
+              "nombre": "Lámpara de Emergencia LED Alta Potencia",
+              "especificacion": "Luz de emergencia LED 500 lúmenes",
+              "cantidad": 2
+            },
+            {
+              "tipo": "LET",
+              "codigo_item": "LET-PC08",
+              "nombre": "Letrero Salida Principal de Emergencia",
+              "especificacion": "Letrero retroiluminado SALIDA DE EMERGENCIA",
+              "cantidad": 1
+            },
+            {
+              "tipo": "PTA",
+              "codigo_item": "PTA-PC08",
+              "nombre": "Puerta Doble de Salida de Emergencia Comedor",
+              "especificacion": "Puerta batiente hacia afuera con barras antipánico dobles",
+              "cantidad": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Z6",
+      "nombre": "Control de Estudios",
+      "descripcion": "Departamento de trámites, expedientes y registros estudiantiles",
+      "puntos_control": [
+        {
+          "id": "PC-09",
+          "nombre": "Control de Estudios - Pasillo de Atención y Archivo",
+          "ubicacion_especifica": "Frente al mostrador de atención al público",
+          "items_esperados": [
+            {
+              "tipo": "EXT",
+              "codigo_item": "EXT-PC09",
+              "nombre": "Extintor Solkaflam / PQS ABC 10 lbs",
+              "especificacion": "Extintor de agente limpio para protección de archivos de papel",
+              "cantidad": 1
+            },
+            {
+              "tipo": "SEÑ",
+              "codigo_item": "SEÑ-PC09",
+              "nombre": "Señal Extintor y Pulsador",
+              "especificacion": "Señal fotoluminiscente COVENIN 1052",
+              "cantidad": 2
+            },
+            {
+              "tipo": "PUL",
+              "codigo_item": "PUL-PC09",
+              "nombre": "Pulsador Manual de Alarma",
+              "especificacion": "Estación manual de alarma de incendios",
+              "cantidad": 1
+            },
+            {
+              "tipo": "LUZ",
+              "codigo_item": "LUZ-PC09",
+              "nombre": "Lámpara de Emergencia LED",
+              "especificacion": "Luz autónoma de emergencia en zona de taquillas",
+              "cantidad": 1
+            },
+            {
+              "tipo": "LET",
+              "codigo_item": "LET-PC09",
+              "nombre": "Letrero Salida de Emergencia",
+              "especificacion": "Letrero fotoluminiscente SALIDA",
+              "cantidad": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Z7",
+      "nombre": "Cafetín",
+      "descripcion": "Punto de expendio de alimentos ligeros y bebidas",
+      "puntos_control": [
+        {
+          "id": "PC-10",
+          "nombre": "Cafetín - Zona de Atención y Servicios",
+          "ubicacion_especifica": "Pared lateral junto a la nevera exhibidora",
+          "items_esperados": [
+            {
+              "tipo": "EXT",
+              "codigo_item": "EXT-PC10",
+              "nombre": "Extintor Polvo Químico Seco ABC 10 lbs",
+              "especificacion": "Extintor PQS 10 lbs con manómetro operativo",
+              "cantidad": 1
+            },
+            {
+              "tipo": "SEÑ",
+              "codigo_item": "SEÑ-PC10",
+              "nombre": "Señal de Extintor y Vía de Evacuación",
+              "especificacion": "Señal fotoluminiscente norma COVENIN",
+              "cantidad": 2
+            },
+            {
+              "tipo": "PUL",
+              "codigo_item": "PUL-PC10",
+              "nombre": "Pulsador de Alarma de Incendio",
+              "especificacion": "Pulsador manual tipo cajetín",
+              "cantidad": 1
+            },
+            {
+              "tipo": "LUZ",
+              "codigo_item": "LUZ-PC10",
+              "nombre": "Lámpara de Emergencia LED",
+              "especificacion": "Luz de emergencia autónoma sobre puerta",
+              "cantidad": 1
+            },
+            {
+              "tipo": "LET",
+              "codigo_item": "LET-PC10",
+              "nombre": "Letrero de Salida",
+              "especificacion": "Letrero indicativo de salida fotoluminiscente",
+              "cantidad": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Z8",
+      "nombre": "Biblioteca",
+      "descripcion": "Biblioteca central, salas de lectura y estantería de libros",
+      "puntos_control": [
+        {
+          "id": "PC-11",
+          "nombre": "Biblioteca - Sala de Lectura Principal",
+          "ubicacion_especifica": "Pasillo central entre hileras de mesas de estudio",
+          "items_esperados": [
+            {
+              "tipo": "EXT",
+              "codigo_item": "EXT-PC11",
+              "nombre": "Extintor de Agente Limpio Solkaflam 10 lbs",
+              "especificacion": "Agente limpio para resguardo de colecciones bibliográficas",
+              "cantidad": 1
+            },
+            {
+              "tipo": "BIE",
+              "codigo_item": "BIE-PC11",
+              "nombre": "Boca de Incendio Equipada (BIE 1.5\")",
+              "especificacion": "Gabinete BIE con cristal, manguera 30m y válvula",
+              "cantidad": 1
+            },
+            {
+              "tipo": "SEÑ",
+              "codigo_item": "SEÑ-PC11",
+              "nombre": "Señal BIE, Extintor y Evacuación",
+              "especificacion": "Señales fotoluminiscentes normadas COVENIN 1052 / 1331",
+              "cantidad": 3
+            },
+            {
+              "tipo": "LUZ",
+              "codigo_item": "LUZ-PC11",
+              "nombre": "Lámpara de Emergencia LED 90 min",
+              "especificacion": "Luz de emergencia LED de amplia cobertura",
+              "cantidad": 2
+            }
+          ]
+        },
+        {
+          "id": "PC-12",
+          "nombre": "Biblioteca - Depósito de Libros y Archivo Histórico",
+          "ubicacion_especifica": "Junto a la puerta de evacuación trasera",
+          "items_esperados": [
+            {
+              "tipo": "EXT",
+              "codigo_item": "EXT-PC12",
+              "nombre": "Extintor CO2 10 lbs",
+              "especificacion": "Extintor CO2 10 lbs soporte metálico de seguridad",
+              "cantidad": 1
+            },
+            {
+              "tipo": "SEÑ",
+              "codigo_item": "SEÑ-PC12",
+              "nombre": "Señal Extintor y Salida de Emergencia",
+              "especificacion": "Señal fotoluminiscente de evacuación y equipo",
+              "cantidad": 2
+            },
+            {
+              "tipo": "PUL",
+              "codigo_item": "PUL-PC12",
+              "nombre": "Pulsador Manual de Alarma",
+              "especificacion": "Estación manual de alarma con palanca de tracción",
+              "cantidad": 1
+            },
+            {
+              "tipo": "LUZ",
+              "codigo_item": "LUZ-PC12",
+              "nombre": "Lámpara de Emergencia LED",
+              "especificacion": "Luz LED de emergencia sobre puerta trasera",
+              "cantidad": 1
+            },
+            {
+              "tipo": "LET",
+              "codigo_item": "LET-PC12",
+              "nombre": "Letrero Salida de Emergencia",
+              "especificacion": "Letrero iluminado SALIDA DE EMERGENCIA",
+              "cantidad": 1
+            },
+            {
+              "tipo": "PTA",
+              "codigo_item": "PTA-PC12",
+              "nombre": "Puerta de Salida de Emergencia Trasera Biblioteca",
+              "especificacion": "Puerta metálica reforzada con barra antipánico",
+              "cantidad": 1
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogo_criterios_normativos": [
+    {
+      "codigo": "EXT-AUS",
+      "categoria": "EXTINTOR",
+      "nombre": "Extintor Ausente",
+      "norma_referencia": "COVENIN 1040 / NFPA 10",
+      "descripcion": "El extintor de incendios no se encuentra en el soporte, gabinete o ubicación física designada según el inventario esperado.",
+      "nivel_riesgo": "CRITICO",
+      "accion_correctiva_recomendada": "Instalar de inmediato un extintor verificado del tipo y capacidad requeridos según el punto de control."
+    },
+    {
+      "codigo": "EXT-OBS",
+      "categoria": "EXTINTOR",
+      "nombre": "Extintor Obstruido",
+      "norma_referencia": "COVENIN 1040 / NFPA 10",
+      "descripcion": "El extintor está bloqueado por muebles, cajas, equipos u otros objetos que impiden su rápido acceso o visibilidad a 1.50m.",
+      "nivel_riesgo": "ALTO",
+      "accion_correctiva_recomendada": "Retirar de forma inmediata todo obstáculo en un radio libre de al menos 1 metro alrededor del equipo."
+    },
+    {
+      "codigo": "EXT-SEN",
+      "categoria": "EXTINTOR",
+      "nombre": "Extintor Sin Señalización",
+      "norma_referencia": "COVENIN 1052 / NFPA 10",
+      "descripcion": "La señal fotoluminiscente del extintor está ausente, deteriorada, ilegible o colocada a una altura fuera de norma.",
+      "nivel_riesgo": "MEDIO",
+      "accion_correctiva_recomendada": "Colocar o reemplazar el cartel fotoluminiscente normalizado de extintor a una altura estándar de 1.80m a 2.00m del suelo."
+    },
+    {
+      "codigo": "BIE-AUS",
+      "categoria": "BIE",
+      "nombre": "Boca de Incendio Equipada Ausente o Incompleta",
+      "norma_referencia": "COVENIN 1331 / NFPA 14",
+      "descripcion": "Falta la manguera, el pitón regulable, la válvula o componentes esenciales dentro del gabinete de la Boca de Incendio Equipada.",
+      "nivel_riesgo": "CRITICO",
+      "accion_correctiva_recomendada": "Suministrar e instalar los accesorios faltantes (manguera de 1.5\", pitón, llaves) y realizar prueba de presión."
+    },
+    {
+      "codigo": "BIE-OBS",
+      "categoria": "BIE",
+      "nombre": "Gabinete BIE Obstruido",
+      "norma_referencia": "COVENIN 1331 / NFPA 14",
+      "descripcion": "El gabinete de la BIE se encuentra bloqueado por elementos físicos que impiden la apertura de la puerta o el despliegue de la manguera.",
+      "nivel_riesgo": "ALTO",
+      "accion_correctiva_recomendada": "Despejar completamente la zona de maniobra del gabinete BIE para garantizar su rápida operación."
+    },
+    {
+      "codigo": "BIE-ABI",
+      "categoria": "BIE",
+      "nombre": "Gabinete BIE Abierto o Inseguro",
+      "norma_referencia": "COVENIN 1331 / NFPA 14",
+      "descripcion": "El gabinete BIE tiene la puerta abierta, el cristal protector roto o desprendido, o carece de precinto/seguro adecuado.",
+      "nivel_riesgo": "MEDIO",
+      "accion_correctiva_recomendada": "Reparar la cerradura/cerradero, reemplazar el cristal de seguridad roto y sellar con precinto frágil de inspección."
+    },
+    {
+      "codigo": "PUL-AUS",
+      "categoria": "PULSADOR",
+      "nombre": "Pulsador Manual de Alarma Ausente o Inoperativo",
+      "norma_referencia": "COVENIN 823 / NFPA 72",
+      "descripcion": "El pulsador manual de la alarma de incendios falta en la pared, está desmontado o no envía señal al panel de control.",
+      "nivel_riesgo": "CRITICO",
+      "accion_correctiva_recomendada": "Reemplazar la estación manual defectuosa y verificar la continuidad del lazo de alarma con la central."
+    },
+    {
+      "codigo": "PUL-OBS",
+      "categoria": "PULSADOR",
+      "nombre": "Pulsador Manual Obstruido",
+      "norma_referencia": "COVENIN 823 / NFPA 72",
+      "descripcion": "El pulsador manual se encuentra inaccesible debido a estantes, carteleras, mobiliario u objetos colocados delante.",
+      "nivel_riesgo": "ALTO",
+      "accion_correctiva_recomendada": "Reubicar los elementos obstructores y garantizar libre acceso al pulsador a una altura de 1.20m."
+    },
+    {
+      "codigo": "LUZ-PIL",
+      "categoria": "LUZ_EMERGENCIA",
+      "nombre": "Luz de Emergencia Inoperativa o Sin Piloto de Carga",
+      "norma_referencia": "COVENIN 1472 / NFPA 101",
+      "descripcion": "La lámpara de emergencia no enciende en la prueba de corte eléctrico, tiene el indicador LED de carga apagado o la batería agotada.",
+      "nivel_riesgo": "ALTO",
+      "accion_correctiva_recomendada": "Sustituir la batería recargable del equipo o reemplazar la unidad de luz de emergencia LED por una nueva."
+    },
+    {
+      "codigo": "SAL-OBS",
+      "categoria": "SALIDA_EVACUACION",
+      "nombre": "Ruta o Salida de Emergencia Obstruida",
+      "norma_referencia": "COVENIN 2239 / NFPA 101",
+      "descripcion": "El pasillo de evacuación o la puerta de salida de emergencia está bloqueada por cajas, cadenas, candados o desperdicios.",
+      "nivel_riesgo": "CRITICO",
+      "accion_correctiva_recomendada": "Remover de inmediato cualquier traba, candado o bloqueo físico en la puerta o pasillo de evacuación."
+    },
+    {
+      "codigo": "SAL-LET",
+      "categoria": "SALIDA_EVACUACION",
+      "nombre": "Letrero de Salida Deficiente o Indescifrable",
+      "norma_referencia": "COVENIN 187 / NFPA 101",
+      "descripcion": "El letrero o cartel de SALIDA DE EMERGENCIA falta, está roto, sin iluminación o descolorido impidiendo su lectura en la oscuridad.",
+      "nivel_riesgo": "MEDIO",
+      "accion_correctiva_recomendada": "Instalar o reparar el letrero fotoluminiscente o autoiluminado de SALIDA según especificaciones COVENIN 187."
+    }
+  ]
+}
